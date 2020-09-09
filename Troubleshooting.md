@@ -1,8 +1,6 @@
-# Troubleshooting
+Use this page to resolve issues you may encounter when running Code Dx on Kubernetes (k8s).
 
 [MinIO is already stopped](#minio-is-already-stopped)
-
-Use this page to resolve issues you may encounter when running Code Dx on Kubernetes (k8s).
 
 >Note:  Commands found in a troubleshooting item will use the following placeholders that you should replace with values matching your deployment.
 - `cdx-svc` is the tool orchestration k8s namespace
