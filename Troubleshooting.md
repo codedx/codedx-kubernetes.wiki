@@ -1,8 +1,8 @@
 Use this page to resolve issues you may encounter when running Code Dx on Kubernetes (k8s).
 
 - [MinIO is already stopped](#minio-is-already-stopped)
-- [Code Dx is using certificates that will expire soon](#codedx-is-using-certificates-that-will-expire-soon)
-- [Code Dx is using expired certificates](#codedx-is-using-expired-certificates)
+- [Code Dx is using certificates that will expire soon](#code-dx-is-using-certificates-that-will-expire-soon)
+- [Code Dx is using expired certificates](#code-dx-is-using-expired-certificates)
 
 >Note:  Commands found in a troubleshooting item will use the following placeholders that you should replace with values matching your deployment.
 - `cdx-svc` is the tool orchestration k8s namespace
